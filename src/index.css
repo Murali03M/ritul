@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-ink antialiased font-sans selection:bg-ink selection:text-white overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .card-minimal {
+    @apply bg-surface border border-ash transition-all duration-300 hover:border-ink hover:shadow-[0_4px_24px_rgba(0,0,0,0.04)] relative;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
